@@ -1,0 +1,359 @@
+# 📝 Todo Application
+
+> A simple and responsive task management application built using Spring Boot, Thymeleaf, Spring Data JPA, and PostgreSQL. The application helps users organize daily tasks by allowing them to create, complete, and delete tasks through an intuitive web interface.
+
+---
+
+# 🚀 Overview
+
+Todo Application is a web-based task management system developed using the Spring Boot MVC architecture. It enables users to efficiently manage their daily tasks by providing features such as task creation, completion tracking, and deletion.
+
+The application follows the MVC design pattern with separate Controller, Service, Repository, and Model layers, making it easy to maintain, scalable, and suitable for learning Spring Boot fundamentals.
+
+---
+
+# ✨ Key Features
+
+## 📝 Task Management
+
+- Add New Tasks
+- View All Tasks
+- Mark Tasks as Completed
+- Toggle Task Status
+- Delete Tasks
+- Automatically Update Task List
+
+---
+
+## 🎨 User Interface
+
+- Clean and Responsive Design
+- Bootstrap 5 UI
+- Simple Dashboard
+- Task Completion Highlight
+- Mobile Friendly Layout
+
+---
+
+## 🗄 Database Management
+
+- PostgreSQL Integration
+- Automatic Table Creation using Hibernate
+- CRUD Operations with Spring Data JPA
+
+---
+
+## ⚙ Spring Boot Features
+
+- Spring Boot MVC
+- Spring Data JPA
+- Thymeleaf Template Engine
+- Hibernate ORM
+- Dependency Injection
+
+---
+
+# 🏗️ System Architecture
+
+```text
+                 +----------------+
+                 |     Browser    |
+                 +--------+-------+
+                          |
+                    HTTP Request
+                          |
+                  Spring Boot MVC
+                          |
+        ---------------------------------
+        |               |               |
+   Controller        Service       Repository
+        |               |               |
+        -------------------------------
+                    Hibernate ORM
+                          |
+                    PostgreSQL Database
+```
+
+---
+
+# ⚙️ Technology Stack
+
+## Frontend
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- Thymeleaf
+
+---
+
+## Backend
+
+- Java
+- Spring Boot
+- Spring MVC
+
+---
+
+## Database
+
+- PostgreSQL
+
+---
+
+## ORM
+
+- Spring Data JPA
+- Hibernate
+
+---
+
+## Build Tool
+
+- Maven
+
+---
+
+## Development Tools
+
+- Eclipse IDE
+- Spring Initializr
+- pgAdmin 4
+- PostgreSQL
+- Git
+- GitHub
+
+---
+
+# 📱 Features
+
+✔ Add Tasks
+
+✔ View Task List
+
+✔ Toggle Task Completion
+
+✔ Delete Tasks
+
+✔ Responsive Design
+
+✔ PostgreSQL Database
+
+✔ MVC Architecture
+
+✔ Bootstrap UI
+
+---
+
+# 🔒 Security
+
+- Input Validation
+- Spring Boot Exception Handling
+- Layered Architecture
+- Database Integrity with JPA
+
+---
+
+# 📂 Project Structure
+
+```text
+TodoApplication/
+
+├── src/
+│
+├── main/
+│   ├── java/
+│   │   └── com/app/todoapp/
+│   │       ├── controller/
+│   │       ├── models/
+│   │       ├── repository/
+│   │       ├── services/
+│   │       └── TodoappApplication.java
+│   │
+│   ├── resources/
+│   │   ├── templates/
+│   │   │     └── tasks.html
+│   │   ├── static/
+│   │   └── application.properties
+│
+├── pom.xml
+└── README.md
+```
+
+---
+
+# ⚡ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/TodoApplication.git
+```
+
+---
+
+## Open Project
+
+Import the project as an **Existing Maven Project** in Eclipse or IntelliJ IDEA.
+
+---
+
+## Configure PostgreSQL
+
+Create a database named:
+
+```sql
+todoapp
+```
+
+Update `application.properties`:
+
+```properties
+spring.datasource.url=jdbc:postgresql://localhost:5432/todoapp
+spring.datasource.username=postgres
+spring.datasource.password=your_password
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+```
+
+---
+
+## Run the Application
+
+```bash
+mvn spring-boot:run
+```
+
+or
+
+Run **TodoappApplication.java** from your IDE.
+
+---
+
+## Open Browser
+
+```
+http://localhost:8080
+```
+
+---
+
+# 🎯 Objectives
+
+- Learn Spring Boot MVC Architecture
+- Perform CRUD Operations
+- Integrate PostgreSQL Database
+- Implement Spring Data JPA
+- Build a Responsive Web Interface
+- Understand MVC Design Pattern
+
+---
+
+# 🌟 Key Highlights
+
+- 📝 Task Management System
+- ☕ Java Spring Boot
+- 🌱 Spring MVC
+- 🗄 PostgreSQL Database
+- 📦 Spring Data JPA
+- 🎨 Bootstrap 5 UI
+- 📄 Thymeleaf Templates
+- ⚡ CRUD Operations
+- 📱 Responsive Design
+
+---
+
+# 📸 Screenshots
+
+Add your application screenshots here.
+
+Example:
+
+```text
+screenshots/
+
+home.png
+
+add-task.png
+
+task-list.png
+
+completed-task.png
+
+database.png
+```
+
+---
+
+# 🚀 Future Enhancements
+
+- User Authentication & Login
+- Task Categories
+- Due Date & Reminders
+- Task Priority Levels
+- Search & Filter Tasks
+- Edit Existing Tasks
+- Dark Mode
+- REST API Integration
+- Email Notifications
+- Docker Deployment
+
+---
+
+# 👨‍💻 Developed By
+
+**Gayatri Shinde**
+
+---
+
+# 🎓 Academic Information
+
+**Degree:** Master of Computer Applications (MCA)
+
+**Project Type:** Mini Project
+
+**Domain:** Java | Spring Boot | Task Management System
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+
+2. Create a new feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+# ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
+
+Your support motivates future improvements and helps others discover the project.
+
+---
+
+# 📄 License
+
+This project is developed for academic and educational purposes.
